@@ -22,7 +22,7 @@ public class FooterTests extends BaseTest {
                 new RedSocial("YouTube","https://www.youtube.com/@blassx31"),
                 new RedSocial("Instagram","https://www.instagram.com/blassx31"),
                 new RedSocial("LinkedIn","https://www.linkedin.com/company/blassx31"),
-                new RedSocial("Tiktok","https://tiktok.com/@blassx31"),
+                new RedSocial("TikTok","https://tiktok.com/@blassx31"),
                 new RedSocial("Facebook","https://www.facebook.com/blassx31")
 
         );

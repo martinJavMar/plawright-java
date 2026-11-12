@@ -26,19 +26,20 @@ public class ExampleTest extends BaseTest {
     }
 
     @Test
-    @Disabled("Ejemplo de test fallido")
-    void failedTest(Page page) {
-        Logs.info("Verificando el logo");
-        assertThat(page.locator("img.login-logo")).hasText("Blass");
-    }
-
-    @Test
     void deallesProductoTest() {
-        final var infoProducto= new InfoProducto(
+        loginPage.autenticarse();
+        productPage.irDetalleItem("Cartuchera");
+
+        final var infoProducto = new InfoProducto(
                 "Cartuchera",
                 5.62,
                 "Conjunto de resaltadores para que tus apuntes destaquen"
         );
-        assertEquals(infoProducto,productDetailPage.obtenerInformacionProducto(),"no coincide");
+
+        assertEquals(
+                infoProducto,
+                productDetailPage.obtenerInformacionProducto(),
+                "no coincide"
+        );
     }
 }
